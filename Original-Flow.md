@@ -57,3 +57,5 @@
 
 1. User กดแถบ 'รวบรวมประกาศ บัณฑิตศึกษา' จากหน้าการค้นหาของระดับปริญญาตรี
 2. เว็บไซต์แสดงหน้ารายละเอียดสำหรับการประกาศของบัณฑิตศึกษา
+
+* [Acceptance Test](https://docs.google.com/spreadsheets/d/1YjU0nc92Hh4Fz1DLByOqstKtgFr7s_iEITsDyXdPiqo/edit#gid=2101079522)
