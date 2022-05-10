@@ -8,7 +8,7 @@
     * [Tools](https://github.com/chayanpx/three-magic-hour-final/wiki/Tools)
     * [Acceptance Test](https://docs.google.com/spreadsheets/d/1YjU0nc92Hh4Fz1DLByOqstKtgFr7s_iEITsDyXdPiqo/edit?usp=sharing)
     * [Commit Message](https://github.com/chayanpx/three-magic-hour-final/wiki/Commit-Message)
-    * [Testing Strategy]()
+    * [Testing Strategy](https://github.com/chayanpx/three-magic-hour-final/wiki/Testing-Strategy)
 
 * Project Development
     * Frontend
