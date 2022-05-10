@@ -7,7 +7,7 @@
     * [Selected Flow](https://github.com/chayanpx/three-magic-hour-final/wiki/Selected-Flow)
     * [Tools]()
     * [Acceptance Test]()
-    * [Commit Message]()
+    * [Commit Message](https://github.com/chayanpx/three-magic-hour-final/wiki/Commit-Message)
 
 * Project Development
     * Frontend
