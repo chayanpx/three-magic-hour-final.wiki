@@ -12,4 +12,4 @@
 6. ผู้ใช้เลือกคณะ 'ทันตแพทยศาสตร์'
 4. เว็บไซต์จะแสดงประกาศที่เกี่ยวข้องของการรับสมัครของคณะทันตแพทยศาสตร์ขึ้นมา
 
-* Acceptance Test
+* [Acceptance Test](https://docs.google.com/spreadsheets/d/1YjU0nc92Hh4Fz1DLByOqstKtgFr7s_iEITsDyXdPiqo/edit#gid=20774001)
