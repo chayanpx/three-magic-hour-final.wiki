@@ -4,7 +4,7 @@
 
 * Project Analysis and Design
     * [Original Flow](https://github.com/chayanpx/three-magic-hour-final/wiki/Original-Flow)
-    * [Selected Flow]()
+    * [Selected Flow](https://github.com/chayanpx/three-magic-hour-final/wiki/Selected-Flow)
     * [Tools]()
     * [Acceptance Test]()
 
