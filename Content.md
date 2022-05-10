@@ -3,7 +3,7 @@
 *  Project Planning using [Jira](https://chayanpx.atlassian.net/jira/software/c/projects/SOF/boards/1/roadmap?shared=&atlOrigin=eyJpIjoiMDc2ZjYwZmRjOTljNDAyMTlhZDU5NjJlYzI1NjkxZGIiLCJwIjoiaiJ9)
 
 * Project Analysis and Design
-    * [Original Flow]()
+    * [Original Flow](https://github.com/chayanpx/three-magic-hour-final/wiki/Original-Flow)
     * [Selected Flow]()
     * [Tools]()
     * [Acceptance Test]()
